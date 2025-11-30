@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+		<title>Sweet Decoration</title>
+		<link rel="stylesheet" href="estilos.css">
+		<script defer src="script.js"></script>
+	</head>
+	<body>
+    	<header>
+			<div class="logo">
+				<a href="index.html">
+					<img src="sweet decoration.jpg" alt="Logo Sweet Decoration">
+				</a>
+			</div>
+
+			<nav>
+				<ul>
+					<li><a href="index.html">Inicio</a></li>
+					<li><a href="catalogo.html">Catálogo</a></li>
+					<li><a href="3. Facturar.html">Facturar</a></li>
+					<li><a href="4. Blog.html">Blog</a></li>
+					<li><a href="5. Contacto.html">Contacto</a></li>
+				</ul>
+			</nav>
+
+        	<div class="iconos-menu">
+            	<a href="https://e7.pngegg.com/pngimages/274/134/png-clipart-magnifying-glass-icon-simple-grey-search-icon-icons-logos-emojis-search-thumbnail.png" class="icono"><i class="fas fa-search"></i></a>
+                <a href="https://w7.pngwing.com/pngs/833/426/png-transparent-shopping-cart-icon-shopping-cart-black-design-trade-thumbnail.png"><i class="fas fa-shopping-cart"></i></a>
+                <a href="https://as1.ftcdn.net/v2/jpg/01/77/30/48/1000_F_177304889_R7cxBSbOlwYk05BRuwj8VZxpLClKSzlk.jpg"><i class="fas fa-cog"></i></a>
+
+				<div class="dropdown">
+					<a href="https://us.123rf.com/450wm/urfandadashov/urfandadashov1808/urfandadashov180818231/108119599-icono-de-vector-de-men%C3%BA-aislado-sobre-fondo-transparente-concepto-de-logo-de-men%C3%BA.jpg?ver=6" class="icono"><i class="fas fa-bars"></i></a>
+					<div class="dropdown-content">
+						<a href="https://c0.klipartz.com/pngpicture/401/227/gratis-png-iconos-de-computadora-usuario-cuenta-de-google-icono-diseno-de-cuenta-microsoft-crear-cuenta.png"><i class="fas fa-user-plus"></i> Crea tu cuenta</a>
+						<a href="https://w7.pngwing.com/pngs/789/888/png-transparent-computer-icons-login-person-user-avatar-log-smiley-desktop-wallpaper-sign-thumbnail.png"><i class="fas fa-user-circle"></i> Mi cuenta</a>
+						<a href="https://e7.pngegg.com/pngimages/833/426/png-clipart-shopping-cart-shopping-cart.png"><i class="fas fa-shopping-cart"></i> Mi carrito</a>
+						<a href="https://e7.pngegg.com/pngimages/348/20/png-clipart-graphics-computer-icons-graphy-offer-icon-angle-text.png"><i class="fas fa-tags"></i> Ofertas</a>
+						<a href="https://w7.pngwing.com/pngs/288/182/png-transparent-customer-service-technical-support-computer-icons-others-face-service-monochrome.png"><i class="fas fa-question-circle"></i> Ayuda</a>
+						<a href="https://e7.pngegg.com/pngimages/125/845/png-clipart-computer-icons-scalable-graphics-iconfinder-free-sign-out-miscellaneous-angle.png"><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a>
+					</div>
+			</div>
+    	</header>
+
+    	<section class="destacados">
+   		 	<div class="redes-sociales">
+        		<span class="siguenos">Síguenos</span>
+        		<ul class="iconos-redes">
+            		<li><a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a></li>
+            		<li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+            		<li><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
+            		<li><a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a></li>
+        		</ul>
+    		</div>
+
+        	<div class="carrusel">
+            	<div class="slides">
+                	<div class="slide active">
+                    	<div class="text">
+                        	<h2>ACCESORIOS</h2> 
+							<h3>NUEVA COLECCIÓN</h3>
+                        	<a href="https://w7.pngwing.com/pngs/340/151/png-transparent-girl-shopping-thumbnail.png" class="btn">Descubre más</a>
+                    	</div>
+                    	<div class="image">
+                        	<img src="imagenes/Shopping_chica.png" alt="Chica de compras">
+                    	</div>
+                	</div>
+
+                	<div class="slide">
+                    	<div class="text">
+                        	<h2>REGALOS PERSONALIZADOS</h2>
+                        	<a href="https://previews.123rf.com/images/usbfco/usbfco1407/usbfco140700061/29794805-cajas-de-regalo-de-cumplea%C3%B1os.jpg" class="btn">Ver más</a>
+                    	</div>
+                    	<div class="image">
+                        	<img src="imagenes/regalo_banner.png" alt="Regalos personalizados">
+                    	</div>
+					</div>
+
+                	<div class="slide">
+                    	<div class="text">
+                        	<h2>DECORACIÓN</h2>
+                        	<a href="https://m.media-amazon.com/images/I/71Akuwt9p1L.jpg" class="btn">Ver más</a>
+                    	</div>
+                    	<div class="image">
+                        	<img src="imagenes/decoracion_banner.png" alt="Vanity-tocador para chicas">
+                    	</div>
+                	</div>
+            	</div>
+          		<button class="prev" onclick="moveSlide(-1)" aria-label="Slide anterior">&#10094;</button>
+            	<button class="next" onclick="moveSlide(1)" aria-label="Slide siguiente">&#10095;</button>
+        	</div>
+			<div class="dots">
+				<span class="dot active" onclick="currentSlide(1)"></span>
+				<span class="dot" onclick="currentSlide(2)"></span>
+				<span class="dot" onclick="currentSlide(3)"></span>
+			</div>
+    	</section>
+
+    	<section class="nuevos-productos">
+        	<div class="contenedor">
+            	<div class="tarjeta">
+                	<h2>DECORACIÓN</h2>
+                	<img src="https://i.pinimg.com/originals/f8/7b/ec/f87bec1831eeec36114af1e6650d2102.png" alt="Imagen muestra de decoración">
+                	<a href="https://cdn-icons-png.flaticon.com/512/2649/2649150.png" class="boton">Comprar</a>
+            	</div>
+            	<div class="tarjeta">
+                	<h2>ACCESORIOS</h2>
+                	<img src="imagenes/optimizadas/jewelry-2117470_1280.jpg" alt="Adolescentes de shopping.">
+                	<a href="https://img.freepik.com/fotos-premium/adolescente-alegre-venta-compras-foto-estudio-adolescente-venta-compras-bolsas_474717-127168.jpg" class="boton">Comprar</a>
+            	</div>
+            	<div class="tarjeta">
+                	<h2>REGALOS PERZONALIZADOS</h2>
+                	<img src="imagenes/optimizadas/pink-553149_1280.jpg" alt="Idea de regalo".>
+                	<a href="https://http2.mlstatic.com/D_NQ_NP_702999-MLC72023343842_102023-Oregalos-de-cumpleanos-mujeres-cesta-de-regalo-de-agra.webp" class="boton">Comprar</a>
+            	</div>
+            	<div class="tarjeta">
+                	<h2>TARJETAS DE REGALO</h2>
+                	<img src="https://www.veganlabel.mx/cdn/shop/products/regalo_1024x1024.png?v=1665679443" alt="Tarjeta de relagalo.">
+					<p>Fácil de regalar, fácil de usar.</p>
+					<p>Obsequia tarjetas de regalo.</p>
+                	<a href="https://tejidointuitivo.com/cdn/shop/files/28_df091427-c05e-45e9-b562-0cc05668c147_1445x.png?v=1706145448" class="boton">Comprar</a>
+            	</div>
+        	</div>
+    	</section>
+
+    	<section class="productos-tendencia">
+			<h2>PRODUCTOS EN TENDENCIA</h2>
+    		<ul>
+        		<li>TODO</li>
+        		<li>LO NUEVO</li>
+        		<li>DECORACIÓN</li>
+        		<li>ACCESORIOS</li>
+    		</ul>
+    		<div class="imagen-productos">
+        		<img src="imagenes/Imagen 1.jpg" alt="Imagen 1">
+        		<img src="imagenes/Imagen 2.jpg" alt="Imagen 2">
+        		<img src="imagenes/Imagen 4.jpg" alt="Imagen 4">
+        		<img src="imagenes/Imagen 5.jpg" alt="Imagen 4">
+    		</div>
+			<h3>DESCUBRE MÁS</h3>
+    	</section>
+
+		<section class="coleccion-agatta">
+			<div class="contenedor-imagen">
+				<img src="imagenes/optimizadas/AdobeStock_236076081.jpeg" alt="Decoracion de una recamara juvenil">
+			</div>
+			<div class="contenedor-texto">
+            	<h1>COLECCIÓN AGATTA</h1>
+            	<a href="https://i.pinimg.com/736x/97/e3/0b/97e30bd16144dbe5e07c08f2e823cd9a.jpg" class="btn-comprar">COMPRAR</a>
+        	</div>
+		</section>
+
+    	<section class="beneficios">
+        	<div class="columna">
+				<img src="https://static.vecteezy.com/system/resources/thumbnails/002/387/676/small_2x/fast-delivery-icon-free-vector.jpg" alt="Entrega rápida" class="icono">
+            	<h2>ENTREGA RÁPIDA Y GRATUITA</h2>
+            	<p>Entregas gratuitas en compras mayores a $499 MXN</p>
+        	</div>
+        	<div class="columna">
+				<img src="https://static.vecteezy.com/system/resources/previews/014/632/080/non_2x/customer-support-icon-design-free-vector.jpg" alt="Soporte al cliente">
+            	<h2>SOPORTE AL CLIENTE 24/7</h2>
+            	<p>¿Necesitas ayuda? Nuestro Servicio de Atención al Cliente estará encantado de atenderte.</p>
+        	</div>
+        	<div class="columna">
+				<img src="https://thumbs.dreamstime.com/b/icono-de-compra-segura-seguro-comprar-simple-vector-ilustraci%C3%B3n-218947772.jpg" alt="Compras seguras">
+            	<h2>COMPRAS GARANTIZADAS</h2>
+            	<p>¿No te gusta? ¡Devuélvelo! Nosotros te cuidamos.</p>
+        	</div>
+		</section>
+
+		<div class="contenedor-piepagina">
+        	<img src="sweet decoration.jpg" alt="Logo" class="sweet-decoration">
+			<div class="pie-pagina">
+				<div class="columna">
+					<h3>Contáctanos:</h3>
+					<p>+91 55 5234 8729</p>
+					<p>Comentarios y sugerencias:</p>
+					<p><a href="mailto:sweetdecoration@integradora.com">sweetdecoration@integradora.com</a></p>
+				</div>
+				<div class="columna">
+					<h3>COMPAÑIA</h3>
+					<p>Nosotros</p>
+					<p>Contáctanos</p>
+					<p>Blog</p>
+					<p>Únete a nuestro equipo</p>
+				</div>
+				<div class="columna">
+					<h3>COMPRAR</h3>
+					<p>Decoración</p>
+					<p>Accesorios</p>
+					<p>Personaliza tu regalo</p>
+					<p>Reseñas</p>
+				</div>
+				<div class="columna">
+					<h3>AYUDA</h3>
+					<p>Servicio al cliente</p>
+					<p>Mi cuenta</p>
+					<p>Políticas de privacidad</p>
+					<p>Facturación</p>
+					<p>Contáctenos</p>
+				</div>
+				<div class="columna-suscripcion">
+					<div class="seccion-suscripcion">
+						<h3>SUSCRÍBETE</h3>
+						<p>Acceso exclusivo a ofertas y noticias.</p>
+						<form action="/suscribirse" method="POST">
+							<input type="email" placeholder="Correo electrónico" required>
+							<button type="submit">Unirse</button>
+						</form>
+				</div>
+			</div>	
+		</div>
+
+		<div class="contenedor-copyright">
+			<footer>
+				<h4>Copyright &copy; 2025 Sweet Decoration. Todos los derechos reservados.</h4>
+			</footer>
+		</div>
+	</body>
+</html>
